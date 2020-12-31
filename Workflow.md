@@ -9,6 +9,8 @@
 
 3. Download the metadata files as HTML and store them in this repository
 
+4. Use HTML parsing to query the HTML files for bounding boxes
+
 4. Process metadata into the BTAA GeoBlacklight Schema with these differences:
 * For the Download link, duplicate the landing page
 * For a Metadata link, choose HTML and link to them stored in GitHub.
