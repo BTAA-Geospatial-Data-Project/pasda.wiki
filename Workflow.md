@@ -4,7 +4,7 @@
 2. Compare this list with PASDA records already in the geoportal
 
 ## Process New Records
-1. For NEW items, use an HTML parsing to query https://www.pasda.psu.edu/ and gather this information:
+1. For NEW items, use HTML parsing to query https://www.pasda.psu.edu/ and gather this information:
 * Title
 * Date
 * Publisher
