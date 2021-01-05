@@ -1,5 +1,5 @@
 ## Gather initial list of landing pages
-1. Collect inventory of landing page links from https://www.pasda.psu.edu/ as a CSV file
+1. Collect inventory of landing page links from https://www.pasda.psu.edu/ as a CSV file. Use this script: https://github.com/BTAA-Geospatial-Data-Project/pasda/blob/main/datasetURLs.py
 
 2. Compare this list with PASDA records already in the geoportal
 
@@ -11,7 +11,7 @@
 * Description
 * Metadata Link
 
-2. Download the metadata files as HTML and store them in this repository
+2. Download the metadata files as HTML and store them in this folder: https://github.com/BTAA-Geospatial-Data-Project/pasda/tree/main/metadata
 
 3. Use HTML parsing to query the HTML files for bounding boxes
 
